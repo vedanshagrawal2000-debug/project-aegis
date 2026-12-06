@@ -1,13 +1,36 @@
 
-# PROJECT AEGIS
-# Our first Python program
+"""
+PROJECT AEGIS
+Multi-Agent AI Ecosystem
 
-print("================================")
-print("       WELCOME TO PROJECT AEGIS")
-print("================================")
+Main application entry point.
+"""
 
-print("Hello! I am Vedansh.")
-print("I am building an AI ecosystem.")
-print("My AI engineering journey starts today!")
-print("I want to become an AI Engineer.")
-print("================================")
+APP_NAME = "PROJECT AEGIS"
+VERSION = "0.1.0"
+
+
+def display_banner():
+    """Display application information."""
+    print("=" * 45)
+    print(f"       {APP_NAME}")
+    print(f"       Version: {VERSION}")
+    print("=" * 45)
+
+
+def main():
+    """Start the AEGIS application."""
+    display_banner()
+
+    print("System Status : INITIALIZING")
+    print("AI Ecosystem  : UNDER DEVELOPMENT")
+    print("Developer     : Vedansh")
+    print("Current Phase : Foundation")
+
+    print("=" * 45)
+    print("AEGIS application started successfully!")
+    print("=" * 45)
+
+
+if __name__ == "__main__":
+    main()
